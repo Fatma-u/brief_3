@@ -11,18 +11,21 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html" aria-current="page">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+  <header class="entete">
+    <nav aria-label="Menu principal" class="menu">
+      <a href="../index.html" class="logo">CartoDrone</a>
+      <a href="../index.html" aria-current="page" class="menu-lien">Accueil</a>
+      <details class="menu-deroulant"> 
+        <summary class="menu-lien">catégories</summary>
+            <ul class="menu-liste">
+              <li><a href="cartographie.html">Cartographie</a></li>
+              <li><a href="fosse.html">Fosse pédologique</a></li>
+              <li><a href="analyses.html">Analyses du sol</a></li>
+              <li><a href="recommandation.html">Recommandation</a></li>
+            </ul>  
+      </details>
+        <a href="a-propos.html" class="menu-lien">À propos</a>
+        <a href="contact.html" class="menu-lien" id="speciale">Contact</a>
     </nav>
   </header>
 

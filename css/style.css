@@ -18,14 +18,86 @@
    ========================================================= */
 
 /* ===== VARIABLES : charte graphique ===== */
-
+:root{
+  --couleur-principale:#FDFCE0;
+  --couleur-section:#EBDFD5;
+  --couleur-fondleger:#626F47;
+  --couleur-appart:#995F2F;
+}
 
 /* ===== BASE ===== */
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.a{
+  text-decoration: none;
+}
+.ul,.ol{
+  list-style: none;
+}
+body{
+  background-image: url(../images/green-tea-bud-leaves-green-tea-plantations-morning.jpg);
+}
 
+/* ===== EN-TÊTE ET MENU ===== */ 
 
-/* ===== EN-TÊTE ET MENU ===== */
-
-
+.menu{
+  padding: 7px;
+  position:relative;
+  display:flex;
+  justify-content:space-between;
+  background-color:#D2D5CB;
+  border-radius: 40px;
+  margin-top:10px;
+}
+.logo{
+  font-size:30px;
+  text-decoration: none;
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  color:var(--couleur-appart);
+  padding: 10px;
+  background-color: var(--couleur-section);
+  border-radius: 44px;  
+}
+.menu-lien{
+    padding: 8px;
+}
+.menu a,.menu summary{
+    cursor:pointer;
+    font-size: clamp(0.9rem, 2.5vw, 1.2rem);
+}
+.menu-deroulant{
+    position:relative;
+}
+.menu-liste{
+    position:absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 180px;
+    margin-top: 8px;
+    z-index: 10;
+    background-color:#626F47;
+    padding: 20px;
+    border-radius: 20px;
+}
+.menu-liste li{
+    padding: 15px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+.menu-liste a{
+  color:white;
+}
+#speciale{
+  background-color: #626F47;
+  border-radius: 40px;
+  color: white;
+  margin: 10px;
+}
 /* ===== CONTENU ===== */
 
 
