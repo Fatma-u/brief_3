@@ -31,10 +31,10 @@
   padding: 0;
   box-sizing: border-box;
 }
-.a{
+a{
   text-decoration: none;
 }
-.ul,.ol{
+ul,ol{
   list-style: none;
 }
 body{
