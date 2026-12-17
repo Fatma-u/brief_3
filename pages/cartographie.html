@@ -8,6 +8,9 @@
   <title>Cartographie — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
+  link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
 </head>
 <body>
   <header class="entete">
@@ -29,8 +32,66 @@
   </header>
 
   <main>
-    <h1>Cartographie de la parcelle par drone</h1>
+    <h1><span class="titre">Cartographie de la parcelle par drone<span></span></h1>
+    <p class="pre-etape">L’utilisation des drones pour les prises de vue et celui des recepteurs GNN(GPS) pour la géolocalisation. </p>
+    <section class="separation">
+      <section class="gauche">
+        <div class="img1">
+          <img src="../images/drone-while.jpg">
+        </div>
+        <div class="img2">
+          <img src="../images/gps.png">
+        </div>
+        <div class="img3">
+          <img src="../images/gps-portable-gpsmap-67.webp">
+        </div>
+        <div class="img4">
+          <img src="../images/capteur.png">
+        </div>
+      </section>
+      <section class="droite">
+        <div class="detail">
+          <span class="numéro">01</span>
+          <p>Verification des paramétrages (les unités,le pays dans lequel nous sommes référencer,...)</p>
+        </div>
+        <div class="detail">
+          <span class="numéro">02</span>
+          <p >Mettre le gps sur mode veil,dimunuer la luminosité et verifier le type de la pile. Prendre un temps pour avoir le maximum de satelites connectés pour une meilleur précision(<=3); </p>
+        </div>
+        <div class="detail">
+          <span class="numéro">03</span>
+          <p>Choisir entre l'utilisation des waypoints ou plutôt la méthode de calcul de zone pour un tracé directe</p>
+        </div>
+        <div class="detail">
+          <span class="numéro">04</span>
+          <p>Prendre des prises de vue avec le capteur pour avoir des points de référence fiable pour la projection de nos données gps./p>
+        </div>
+        <div class="detail">
+          <span class="numéro">05</span>
+          <p>En utilisant le logiciel QGIS ,pour la projection des coordonnées prises avec le gps sur une carte du monde</p>
+        </div>
 
+      </section>
+    </section>
+    <h2><span class="titre">Galérie de notre site<span>----</span></h1>
+    <video controls width="500">
+      <source src="../images/capsule-vidéo.mp4">Visionner la vidéo
+    </video>
+    <section class="catalogue">
+      <figure>
+        <img src="../images/WhatsApp Image 2026-12-14 at 14.16.04 (3).jpeg" alt="les fosses entrain d'être creusée">
+        <figcaption>Les fosses entrain d'être creusée</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/WhatsApp Image 2026-12-14 at 14.16.04.jpeg" alt="ferme école DFS fermeture des fosses">
+        <figcaption>Ferme école DFS fermeture des fosses</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/WhatsApp Image 2026-12-12 at 13.57.51.jpeg" alt="Ferme école DFS avant l'ouverture des fosses">
+        <figcaption>Ferme école DFS avant l'ouverture des fosses</figcaption>
+      </figure>
+      
+    </section>
     <!-- TODO :
       Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
       planification de la mission, collecte, traitement, carte obtenue et surface.
