@@ -33,13 +33,24 @@
 }
 a{
   text-decoration: none;
+  color:inherit;
 }
 ul,ol{
   list-style: none;
+  color:inherit;
 }
 body{
   background-image: url(../images/green-tea-bud-leaves-green-tea-plantations-morning.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  backdrop-filter: blur(1px);
 }
+img{
+  width: 50%;
+
+}
+
 
 /* ===== EN-TÊTE ET MENU ===== */ 
 
@@ -48,9 +59,10 @@ body{
   position:relative;
   display:flex;
   justify-content:space-between;
-  background-color:#D2D5CB;
+  background-color:rgba(98, 111, 71, 0.3);
   border-radius: 40px;
   margin-top:10px;
+  z-index: 1;
 }
 .logo{
   font-size:30px;
@@ -80,9 +92,22 @@ body{
     min-width: 180px;
     margin-top: 8px;
     z-index: 10;
-    background-color:#626F47;
+    background-color:rgba(98, 111, 71, 0.3);
     padding: 20px;
     border-radius: 20px;
+}
+.menu-lien:hover{
+  background-color:#995F2F;
+  margin:5px;
+  border-radius: 30px;
+  transform:translateY(-2px);
+  color:white;
+}
+.menu-liste a:hover{
+  background-color:white;
+  padding: 10px;
+  border-left: 5px solid #995F2F;
+  color:black;
 }
 .menu-liste li{
     padding: 15px;
@@ -93,10 +118,134 @@ body{
   color:white;
 }
 #speciale{
-  background-color: #626F47;
+  background-color: white;
   border-radius: 40px;
-  color: white;
+  color: black;
   margin: 10px;
+}
+#speciale svg ,.bouton2-principal svg{
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;           
+  color: #5d6644;           
+}
+.menu-lien{
+  display: inline-flex;
+  flex-direction: row;
+  z-index: 1;
+}
+.titre-principal{
+color:black;
+font-size: 5rem;
+font-family: "Lobster Two",cursive;
+align-items: center;
+text-align: center;
+margin-top: 80px;
+margin-bottom: 3px;
+}
+.spect{
+ background-color: #995F2F;
+ color:#FDFCE0;
+ padding:20px;
+ border-radius: 50px;
+}
+.sous-titre{
+  font-size: 7.5rem;
+  align-items: center;
+  text-align: center;
+  font-family: "Outfit",sans-serif;
+  color:white;
+  
+}
+.detail{
+  align-items: center;
+  text-align: center;
+  font-family: "Quicksand",sans-serif;
+  font-size: 1.2rem;
+  color:#FDFCE0;
+  margin-top:3px;
+  margin-bottom: 3px;
+}
+.boutons{
+    display: flex; 
+    position: absolute;
+    margin-top: 20px;
+}
+.bouton1-principal{
+  background-color:#995F2F;
+  color:white;
+  padding:20px;
+  border-radius: 30px;
+  margin-left:65vh;
+  font-size: 1.6rem;
+  font-family: "Quicksand",sans-serif;
+  font-weight: bold;
+ 
+}
+.bouton1-principal svg,.titre-carrousel svg{
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;           
+  color: white; 
+}
+.bouton2-principal{
+  background-color: white;
+  color:black;
+  padding: 20px;
+  border-radius: 30px;
+  margin-left: 25vh;
+  font-size:1.6rem;
+  font-family: "Quicksand",sans-serif;
+  font-weight: bold;
+}
+.titre-carrousel svg{
+  margin-left: 10vh;
+}
+.bouton1-principal:hover,.bouton2-principal:hover{
+  transform: translateY(-4px);
+}
+
+.carrousel-total{
+  width: 500px;
+  display: flex;
+  margin-left:75% ;
+  margin-top:120px;
+}
+.carrousel-active{
+  position: relative;
+  background-color: rgba(98, 111, 71, 0.3);
+  border:1px solid #FDFCE0;
+  border-radius: 50px;
+}
+.carrousel-image{
+  width: 40vh;
+  margin:5px;
+  border-radius: 50px;
+}
+.carrousel-active figcaption{
+  margin-left:5vh;
+  margin-top: 3px;
+  margin-bottom: 3px;
+  color:white;
+  font-family: "Quicksand",sans-serif;
+}
+.badge{
+  background-color: rgba(98, 111, 71, 0.3);
+    border-radius: 50px;
+    padding: 10px;
+    text-align: center;
+    width: 20%;
+    color:white;
+    font-size: 20px;
+    margin-bottom:20px;
+}
+
+footer{
+  text-align: center;
+  align-items: center;
+  padding:5px;
+  background-color: #FDFCE0;
+  font-family: "Quicksand",sans-serif;
 }
 /* ===== CONTENU ===== */
 

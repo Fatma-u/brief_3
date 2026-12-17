@@ -8,16 +8,28 @@
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Outfit:wght@100..900&family=Pacifico&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@700&display=swap" rel="stylesheet">
+
 </head>
 <body>
   <header class="entete">
     <nav aria-label="Menu principal" class="menu">
       <a href="index.html" class="logo">CartoDrone</a>
-      <a href="index.html" aria-current="page" class="menu-lien">Accueil</a>
+      
+      <a href="index.html" aria-current="page" class="menu-lien"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+  <path d="M9 21v-7a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v7"/>
+</svg> Accueil</a>
       <details class="menu-deroulant"> 
-        <summary class="menu-lien">catégories</summary>
+        <summary class="menu-lien"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+  <path d="M4 3v18M8 6h7M8 12h12M8 18h10"/>
+</svg> Catégories <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m4 8 8 8 8-8"/>
+</svg></summary>
             <ul class="menu-liste">
               <li><a href="pages/cartographie.html">Cartographie</a></li>
               <li><a href="pages/fosse.html">Fosse pédologique</a></li>
@@ -25,37 +37,63 @@
               <li><a href="pages/recommandation.html">Recommandation</a></li>
             </ul>  
       </details>
-        <a href="pages/a-propos.html" class="menu-lien">À propos</a>
-        <a href="pages/contact.html" class="menu-lien" id="speciale">Contact</a>
+        <a href="pages/a-propos.html" class="menu-lien"> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+  <circle cx="12" cy="12" r="10"/>
+  <path d="M12 11v6M12 7h.01"/>
+</svg> À propos</a>
+        <a href="pages/contact.html" class="menu-lien" id="speciale">Contact <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <circle cx="12" cy="12" r="12" fill="currentColor"/>
+  <path d="M8 16l8-8M9 8h7v7" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></a>
     </nav>
   </header>
 
   <main>
-    <hgroup>
-      <h1 class="titre-principal">Visualiser votre terrain avec CartoDrone</h1>
+    <section class="introduction">
+      <hgroup>
+      <h1 class="titre-principal">Visualiser votre terrain avec <span class="spect">CartoDrone</span></h1>
       <p class="sous-titre">De l'athmosphère à la terre</p>
-    </hgroup>
-    <p class="detail">Comprendre les relations sol-plante-atmosphère et le système de production végétal à travers la cartographie avec GPS et drone et l’analyse physico-chimique d’échantillont de sol </p> 
-    <a class="bouton1-principal">Cartographie</a>
-    <a class="bouton2-principal">Réalisation de fosse</a>
-    <p class="badge">Digital Farming School</p>
-
+      </hgroup>
+      <p class="detail">Comprendre les relations sol-plante-atmosphère et le système de production végétal à travers la cartographie avec GPS et drone et l’analyse physico-chimique d’échantillont de sol </p> 
+      <div class="boutons">
+        <a class="bouton1-principal" href="pages/cartographie.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 5 3 7v14l5-2 8 2 5-2v-8M8 5v14M16 14v7"/>
+  <path d="M16 11s-4-3.3-4-6a4 4 0 0 1 8 0c0 2.7-4 6-4 6z"/>
+  <circle cx="16" cy="5" r="1.2"/>
+</svg>Cartographie <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <circle cx="12" cy="12" r="12" fill="currentColor"/>
+  <path d="M8 16l8-8M9 8h7v7" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></a>
+        <a class="bouton2-principal" href="pages/fosse.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9 2h6M12 2v8"/>
+  <path d="M9 10h6v3a3 3 0 0 1-6 0z"/>
+  <path d="M2 17h4l2 5h8l2-5h4"/>
+</svg>Réalisation de fosse <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <circle cx="12" cy="12" r="12" fill="currentColor"/>
+  <path d="M8 16l8-8M9 8h7v7" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></a>
+      </div>
     <div class="carrousels">
       <div class="carrousel-total">
         <figure class="carrousel-active">
+          <figcaption class="titre-carrousel">Réalisation de fosse<svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <circle cx="12" cy="12" r="12" fill="currentColor"/>
+  <path d="M8 16l8-8M9 8h7v7" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></figcaption>
           <img src="images/flat-lay-gardening-concept.jpg" alt="outils pour creuser" class="carrousel-image">
-          <figcaption class="titre-carrousel">Réalisation de fosse</figcaption>
         </figure>
-        <figure class="carrousel">
+        <!--<figure class="carrousel">
           <img src="images/woman-checking-covid-19-mobile-application.jpg" alt="Drône et carte" class="carrousel-image">
           <figcaption class="titre-carrousel">Cartographie</figcaption>
         </figure>
         <figure class="carrousel">
           <img src="images/closeup-picture-gardener-s-hands-planting-plant.jpg" alt="prélévement des différentes couches du sol" class="carrousel-image">
           <figcaption class="titre-carrousel">Analyse du sol</figcaption>
-        </figure>
+        </figure>-->
       </div> 
     </div>
+    </section>
+    <p class="badge">Digital Farming School</p>
   </main>
 
   <footer>
