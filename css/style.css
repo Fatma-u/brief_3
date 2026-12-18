@@ -39,7 +39,7 @@ ul,ol{
   list-style: none;
   color:inherit;
 }
-body{
+.princip{
   background-image: url(../images/green-tea-bud-leaves-green-tea-plantations-morning.jpg);
   background-size: cover;
   background-repeat: no-repeat;
