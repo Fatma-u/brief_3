@@ -7,10 +7,14 @@
   <meta name="description" content="Contactez l'auteur du projet CartoDrone pour une question ou une demande de conseil.">
   <title>Contact — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/contact.css">
   <script src="../js/script.js" defer></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Outfit:wght@100..900&family=Pacifico&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@700&display=swap" rel="stylesheet">
 </head>
 <body>
   <header class="entete">
@@ -46,11 +50,9 @@
   <main>
     <h1><span class="titre">Contact<span></span></h1>
     <section class="principale">
-      <div class="gauche-photo">
-        <img src="../images/cheerful-woman-using-laptop-smartphone.jpg">
-      </div>
-      <div class="droite">
-        <form action="/submit" method="post">
+        <img src="../images/cheerful-woman-using-laptop-smartphone.jpg" class="gauche-photo">
+      
+        <form action="/submit" method="post" class="droite">
           <label for="Name">Nom: </label>
           <input type ="text" id="Name"><br>
           <label for="Prenom">Prénom:</label>
@@ -59,8 +61,8 @@
           <input type="text" id="Objet"><br>
           <label for="message">Message:</label>
           <input type="text" id="message">
+          <button type="submit">Envoyer</button>
         </form>
-      </div>
     </section>
     <!-- TODO :
       Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
