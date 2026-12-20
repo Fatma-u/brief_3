@@ -52,8 +52,67 @@ const besoinsCultures = [
     textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"], // textures favorables
     aVerifier: true,                 // booléen : passez à false une fois les valeurs vérifiées
     source: "À compléter (fiche technique, cours AG4…)" // texte : d'où viennent ces valeurs
+  },
+  {
+    id: "riz",
+    nom: "Riz",
+    nomScientifique: "Oryza sativa",
+    rendementVise: 4,
+    phMin: 5.5,
+    phMax: 7,
+    azote: 90,
+    phosphore: 35,
+    potassium: 50,
+    matiereOrganiqueMin: 2,
+    textures: ["limoneuse", "limono-argileuse", "argileuse"],
+    aVerifier: true,
+    source: ""
+  },
+  {
+    id: "manioc",
+    nom: "Manioc",
+    nomScientifique: "Manihot esculenta",
+    rendementVise: 15,
+    phMin: 5,
+    phMax: 7,
+    azote: 60,
+    phosphore: 30,
+    potassium: 100,
+    matiereOrganiqueMin: 1.5,
+    textures: ["sableuse", "sablo-limoneuse", "limoneuse"],
+    aVerifier: true,
+    source: ""
+  },
+  {
+    id: "tomate",
+    nom: "Tomate",
+    nomScientifique: "Solanum lycopersicum",
+    rendementVise: 40,
+    phMin: 6,
+    phMax: 7,
+    azote: 150,
+    phosphore: 80,
+    potassium: 200,
+    matiereOrganiqueMin: 2.5,
+    textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"],
+    aVerifier: true,
+    source: ""
+  },
+  {
+    id: "plantain",
+    nom: "Banane plantain",
+    nomScientifique: "Musa paradisiaca",
+    rendementVise: 10,
+    phMin: 5.5,
+    phMax: 7,
+    azote: 120,
+    phosphore: 40,
+    potassium: 300,
+    matiereOrganiqueMin: 3,
+    textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"],
+    aVerifier: true,
+    source: ""
   }
 
-  // TODO : ajoutez vos cultures ici, avec exactement les mêmes champs et les mêmes unités.
-  // N'oubliez pas la virgule entre deux objets du tableau.
+  
 ];
