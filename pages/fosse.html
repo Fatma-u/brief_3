@@ -7,16 +7,21 @@
   <meta name="description" content="Réaliser une fosse pédologique et lire les horizons du sol : méthode, observations et photos de terrain.">
   <title>Fosse pédologique — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/fosse.css">
   <script src="../js/script.js" defer></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">.
+  <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Outfit:wght@100..900&family=Pacifico&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@700&display=swap" rel="stylesheet">
 
 </head>
 <body>
   <header class="entete">
     <nav aria-label="Menu principal" class="menu">
       <a href="../index.html" class="logo">CartoDrone</a>
+      <button class="burger" aria-label="Ouvrir menu" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu preview-icon"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></button>
       <a href="../index.html" aria-current="page" class="menu-lien"> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
   <path d="M9 21v-7a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v7"/>
@@ -49,16 +54,33 @@
     <h1><span class="titre">Réalisation fosse pédologique<span></span></h1>
     <p class="pre-etape">Les étapes successives de la réalisation d’une fosse selon les paramètres: Largeur,Longueur et profondeur.</p>
     <section class="etapes">
-      <div class="etape-1">En utilisant la pioche ,délimité les paramètres longueur et largeur 1m<span class="numéro">01</span></div>
-      <div class="etape-2">En utilisant toujours la pioche pour creuser ,on ajoute la pelle pour faire sortir le sable et le mettre de côté tout en faisant attention à ne pas confondre les mésures préetablie et gardant à l'esprit que la pronfondeur rechercher est de 1,2m<span class="numéro">02</span></div>
-      <div class="etape-3">En utilisant maintenant une troueille délimité bien votre fosse et identifier les différentes couches <span class="numéro">03</span></div>
+
+      <div>
+      <span class="numéro">01</span>
+      <p class="etape-1">En utilisant la pioche ,délimité les paramètres longueur et largeur 1m</p>
+      </div>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevrons-right preview-icon"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg>
+      <div>
+        <span class="numéro">02</span>
+        <p class="etape-2">En utilisant toujours la pioche pour creuser ,on ajoute la pelle pour faire sortir le sable et le mettre de côté tout en faisant attention à ne pas confondre les mésures préetablie et gardant à l'esprit que la pronfondeur rechercher est de 1,2m</p>
+      </div>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevrons-right preview-icon"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg>
+      <div>
+        <span class="numéro">03</span>
+        <p class="etape-3">En utilisant maintenant une troueille délimité bien votre fosse et identifier les différentes couches </p>
+      </div>
+      
     </section>
     <section class="result">
       <article class="resultat">
         <span>Les résultats trouvés :</span>
         <p>Les couleurs:</p>
         <p>Structure:</p>
-        <p>Racines:<span>Racine min:</span> <span>Racine max:</span></p>
+        <p> Les Racines:</p>
+        <ol>
+            <li><span>Racine min:</span> </li>
+            <li><span>Racine max:</span></li>
+          </ol>
       </article>
     </section>
     <section class="catalogue_fosse">
