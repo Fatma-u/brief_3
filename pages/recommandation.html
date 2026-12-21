@@ -7,11 +7,15 @@
   <meta name="description" content="Choisissez une culture : l'outil indique si elle peut réussir sur ce sol et quelles quantités d'éléments ajouter.">
   <title>Recommandation — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/recommandation.css">
   <script src="../js/donnees.js" defer></script>
   <script src="../js/script.js" defer></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Outfit:wght@100..900&family=Pacifico&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@700&display=swap" rel="stylesheet">
 </head>
 <body>
   <header class="entete">
@@ -46,18 +50,21 @@
   </header>
 
   <main>
-    <h1><span class="titre">Outil de recommandation de cultures<span></span></h1>
-    <details>
-      <summary class="">Cultures à rechercher</summary>
-        <ul class="">
-          <li>Tomate</li>
-          <li>Concombre</li>
-          <li>Riz</li>
-          <li>Arachide</li>
-          <li>Choux</li>
-        </ul>
-    </details>
-    <section class="gauche">
+    <div class="separation">
+      <h1><span class="titre">Outil de recommandation de cultures<span></span></h1>
+      <details>
+        <summary class="title">Cultures à rechercher</summary>
+          <ul class="culture">
+            <li>Aubergine</li>
+            <li>Manioc</li>
+            <li>Riz</li>
+            <li>Banane</li>
+            <li>MaÏs</li>
+          </ul>
+      </details>
+    </div>
+  <section class="separe">
+    <article class="gauche">
       <div class="image-1">
         <img src="../images/aubergine1.jpg">
       </div >
@@ -69,10 +76,10 @@
           <img src="../images/Aubergine3.jpg">
         </div>
       </div>
-    </section>
+    </article>
     <section class="droite">
       <article class="element_verification">
-        <p>Nom Scientifique:</p>
+        <p class="nom1">Nom Scientifique:</p>
         <p>Rendement visé:</p>
         <p>pHmin:</p>
         <p>pHmax:</p>
@@ -80,9 +87,11 @@
         <p>Phosphore:</p>
         <p>Texture:</p>
         <p>Matières organiques</p>
-        <span>Résultat:</span>
       </article>
     </section>
+  </section>  
+  <p class="result">Résultat:</p>
+    
     
     <!-- TODO :
       L'utilisateur choisit une culture. La page lui indique :
