@@ -25,3 +25,30 @@
 
 
 // ===== FORMULAIRE DE CONTACT (pages/contact.html) =====
+// Les éléments à faire apparaître
+const elements = document.querySelectorAll(
+  ".etapes div, .resultat, .catalogue_fosse figure, .images-carto img, .liste-carto li, .sol > *, video"
+);
+
+// Le surveillant : il prévient quand un élément entre dans l'écran
+const observer = new IntersectionObserver((entrees) => {
+  entrees.forEach((entree) => {
+    if (entree.isIntersecting) {                 // l'élément est visible
+      entree.target.classList.add("visible");    // on l'affiche
+      observer.unobserve(entree.target);         // on arrête de le surveiller
+    }
+  });
+});
+
+elements.forEach((el) => {
+  el.classList.add("cache");                     // on le cache au départ
+
+  // Déjà visible au chargement de la page ? On l'affiche tout de suite
+  if (el.getBoundingClientRect().top < window.innerHeight) {
+    el.classList.add("visible");
+  } else {
+    observer.observe(el);                        // sinon on attend le scroll
+  }
+});
+  
+

@@ -73,34 +73,68 @@ main{
     
 }
 .drone{
-display: flex;               
-align-items: center;                           
-height: 145px;
-background-color: #fff;
-border: 1px solid #626F47;
-border-radius: 50px;
-margin-bottom:50px;
-margin-top: 10px;
-padding-right: 30px;
+    display: flex;               
+    align-items: center;                           
+    height: 145px;
+    background-color: #fff;
+    border: 1px solid #626F47;
+    border-radius: 50px;
+    margin-bottom:50px;
+    margin-top: 10px;
+    padding-right: 30px;
 
 }
 .fosse{
     display: flex;
     flex-direction:row-reverse;
     height: 145px;
-background-color: #fff;
-border: 1px solid #626F47;
-border-radius: 50px;
-margin-bottom:50px;
-margin-top: 10px;
-padding-left: 30px;
-}
+    background-color: #fff;
+    border: 1px solid #626F47;
+    border-radius: 50px;
+    margin-bottom:50px;
+    margin-top: 10px;
+    padding-left: 30px;
+    }
 
 footer{
     background-color: #995F2F;
     color:white;
 }
 
+@media (max-width: 800px){
+
+  .entete{
+    height: 30vh;
+  }
+
+  .titre-p{
+    font-size: 2rem;
+    padding: 0 20px;
+  }
+
+  .accroche{
+    font-size: 1.1rem;
+    padding: 0 20px;
+  }
+
+  .descript{
+    grid-template-columns: 1fr;   
+    width: 100%;                  
+    gap: 20px;
+  }
+
+  .descript img{
+    width: 40%;                   
+  }
+
+  .drone,
+  .fosse{
+    height: auto;                 
+    min-height: 145px;
+    margin: 0;                    
+    font-size: 0.9rem;
+  }
+}
 
 
 

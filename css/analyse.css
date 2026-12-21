@@ -55,3 +55,52 @@ flex-wrap: wrap;
 .texte p{
     padding: 20px;
 }
+
+
+@media (max-width:800px){
+
+    body{
+        width:100%;
+    }
+
+    .explique{
+        width:60vw;
+        font-size:1rem;
+        border-radius:25px;
+        margin-bottom:20px;
+        padding:15px;
+    }
+
+    .explique p{
+        margin:10px;   
+    }
+
+    .droite img{
+        width:60vw;
+        height:auto;
+        height:100vh;
+        object-fit:cover;
+        border-radius:25px;
+    }
+    .separation{
+        flex-direction:column;
+        gap:15px;
+        padding:10px;
+    }
+
+    .ligne .texte{
+        width:100vw;
+        min-height:auto;
+        padding:15px;
+        border-radius:25px;
+        margin-left: 50px;
+       
+    }
+
+    .texte p{
+        padding:10px;
+        font-size:0.95rem;
+        line-height:1.6;
+    }
+
+}

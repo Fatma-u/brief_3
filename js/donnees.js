@@ -99,7 +99,7 @@ const besoinsCultures = [
     source: ""
   },
   {
-    id: "plantain",
+    id: "Banane",
     nom: "Banane plantain",
     nomScientifique: "Musa paradisiaca",
     rendementVise: 10,

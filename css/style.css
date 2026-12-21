@@ -247,13 +247,117 @@ footer{
   background-color: #FDFCE0;
   font-family: "Quicksand",sans-serif;
 }
-/* ===== CONTENU ===== */
 
 
-/* ===== FORMULAIRES ===== */
+
+@media (max-width: 800px){
+
+  body{
+    width:100%;
+  }
+
+  .princip{
+    background-position:center;
+    background-size:cover;
+  }
 
 
-/* ===== PIED DE PAGE ===== */
+  .menu{
+    flex-direction:row;
+    align-items:center;
+    gap:10px;
+    margin:10px;
+    padding:10px;
+  }
 
+  .logo{
+    font-size:24px;
+  }
 
-/* ===== RESPONSIVE ===== */
+  .menu-lien{
+    padding:6px;
+  }
+
+  .menu a,
+  .menu summary{
+    font-size:0.85rem;
+  }
+
+  .menu-liste{
+    min-width:150px;
+    padding:10px;
+  }
+
+  .titre-principal{
+    font-size:2.2rem;
+    margin:35px 10px 10px;
+  }
+
+  .sous-titre{
+    font-size:2.5rem;
+    padding:5px;
+  }
+
+  .spect{
+    padding:10px;
+  }
+
+  .detail{
+    font-size:0.9rem;
+    padding:0 15px;
+  }
+
+  .boutons{
+    flex-direction:row;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:5px;
+    margin-top:5px;
+  }
+
+  .bouton1-principal,
+  .bouton2-principal{
+    font-size:1rem;
+    padding:14px 20px;
+    margin-top:15px;
+   margin-left: 70px;
+
+  }
+
+  .carrousel-total{
+    width:100%;
+    max-width:350px;
+    margin-left :50px;
+    justify-content:start;
+    margin-top:170px;
+
+  
+  }
+
+  .carrousel-image{
+    width:100%;
+    max-width:280px;
+    height:auto;
+    border-radius:30px;
+  }
+
+  .carrousel-active figcaption{
+    margin:10px;
+    text-align:center;
+    font-size:0.85rem;
+  }
+
+  .badge{
+    width:fit-content;
+    max-width:90%;
+    font-size:14px;
+    padding:8px 15px;
+    margin:10px auto;
+  }
+
+  footer{
+    font-size:0.8rem;
+    padding:15px;
+  }
+
+}
