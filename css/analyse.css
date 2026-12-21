@@ -1,0 +1,57 @@
+:root{
+  --couleur-principale:#FDFCE0;
+  --couleur-section:#EBDFD5;
+  --couleur-fondleger:#626F47;
+  --couleur-appart:#995F2F;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.explique {
+    font-size: 1.2rem;
+    color: white;
+    background-color: #626F47;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+    margin-bottom: 30px;
+}
+
+.explique p{
+    margin-top: 43px;
+    margin-left: 40px;
+    margin-right: 20px;
+}
+
+.droite img{
+width: 50vw;
+height: 50vh;
+border-top-left-radius: 50px;
+border-bottom-left-radius: 50px;
+
+}
+
+.gauche img{
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;    
+}
+.separation{
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+}
+
+.ligne .texte{
+    width: 100vw;
+    height: 50vh;
+    background-color: white;
+    padding: 20px;
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+   
+}
+.texte p{
+    padding: 20px;
+}

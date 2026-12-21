@@ -82,6 +82,11 @@ object-fit:cover;
 width: 100vw;
 }
 figcaption{
-    display: flex;
-    
+    display: flex;   
+}
+@media (min-width:800px) {
+    .separation{
+        grid-template-columns: 1fr 1fr;
+        gap:30px;
+    }
 }
